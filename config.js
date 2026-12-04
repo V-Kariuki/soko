@@ -1,0 +1,2 @@
+// DEMO build: no server needed. demo.js provides sample data and a fake sign-up that live in the browser.
+window.SOKO_CONFIG = { SUPABASE_URL: "demo", SUPABASE_ANON_KEY: "demo", AUTH_MODE: "password", DEMO: true };
